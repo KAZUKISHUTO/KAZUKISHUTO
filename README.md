@@ -1,23 +1,62 @@
-hello world
-<p align="left"> 
-  <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KAZUKISHUTO&layout=compact&count_private=true&show_icons=true&theme=tokyonight" />
-  <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=KAZUKISHUTO&count_private=true&show_icons=true&show_icons=true&theme=tokyonight" />
+# 👋 Hello World
+
+<p>
+  I'm Kazuki Shuto.<br>
+  Web Developer / Product Manager
 </p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=KAZUKISHUTO&theme=onedark&column=7
-)](https://github.com/ryo-ma/github-profile-trophy)
+<br>
 
-<!--
-**KAZUKISHUTO/KAZUKISHUTO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Tech Stack
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxt,nodejs,python,aws,docker,git&theme=dark" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+## 📊 GitHub Stats
+
+<table>
+<tr>
+<td>
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=KAZUKISHUTO&show_icons=true&theme=tokyonight&hide_border=true"
+/>
+
+</td>
+
+<td>
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=KAZUKISHUTO&layout=compact&theme=tokyonight&hide_border=true"
+/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🏆 Achievements
+
+<p align="center">
+<img
+ src="https://github-profile-trophy.vercel.app/?username=KAZUKISHUTO&theme=tokyonight&no-frame=true&column=7"
+/>
+</p>
+
+<br>
+
+## 📈 Activity
+
+<img
+ src="https://github-readme-activity-graph.vercel.app/graph?username=KAZUKISHUTO&theme=tokyo-night&hide_border=true"
+/>
+
+<br>
+
+---
+
+⭐️ From [KAZUKISHUTO](https://github.com/KAZUKISHUTO)
