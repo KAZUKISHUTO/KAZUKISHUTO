@@ -10,25 +10,22 @@
 
 ## 🚀 About Me
 
-```ts
-const kazuki = {
-  role: [
-    "Product Manager",
-    "Web Developer",
-    "Programming Instructor",
-    "Mentor"
-  ],
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=1200&color=38BDF8&background=0D111700&multiline=true&repeat=false&width=620&height=170&lines=%24+whoami;%3E+Kazuki+Shuto+%7C+Product+Manager+%C3%97+Web+Developer;%24+cat+roles.txt;%3E+PM+%2F+Web+Developer+%2F+Instructor+%2F+Mentor;%24+echo+%24MISSION;%3E+Create+products+that+help+people+achieve+their+goals." alt="terminal intro" />
+</p>
 
-  focus: [
-    "Web Development",
-    "Product Improvement",
-    "Developer Education"
-  ],
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Product_Manager-38BDF8?style=for-the-badge&labelColor=0f2027" />
+  <img src="https://img.shields.io/badge/Role-Web_Developer-38BDF8?style=for-the-badge&labelColor=0f2027" />
+  <img src="https://img.shields.io/badge/Role-Instructor-38BDF8?style=for-the-badge&labelColor=0f2027" />
+  <img src="https://img.shields.io/badge/Role-Mentor-38BDF8?style=for-the-badge&labelColor=0f2027" />
+</p>
 
-  philosophy:
-    "Create products that help people achieve their goals."
-};
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Web_Development-2c5364?style=for-the-badge&labelColor=0f2027" />
+  <img src="https://img.shields.io/badge/Focus-Product_Improvement-2c5364?style=for-the-badge&labelColor=0f2027" />
+  <img src="https://img.shields.io/badge/Focus-Developer_Education-2c5364?style=for-the-badge&labelColor=0f2027" />
+</p>
 
 ## 🛠️ Tech Stack
 
