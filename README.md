@@ -4,7 +4,6 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=560&lines=Building+products+that+help+people+grow;Teaching+programming+as+an+instructor+%26+mentor;Crafting+websites+with+care" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=KAZUKISHUTO&label=Profile%20Views&color=0e75b6&style=flat" />
 
 </div>
 
